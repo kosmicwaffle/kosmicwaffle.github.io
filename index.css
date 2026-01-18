@@ -1,0 +1,109 @@
+ /* Variables, global scope */
+:root {
+  --lightest-colour: rgb(235, 235, 235);
+  --midtone-colour: rgb(112, 112, 112);
+  --darkest-colour: #1a1a1a;
+  --primary-color: #cc33b8;
+}
+
+/* Apply to the whole page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(112, 112, 112);
+  margin: 0;
+  padding: 0;
+}
+
+/* Main content area */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: var(--lightest-colour)
+}
+
+.screen-container {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  padding-left: 300px;
+  padding-right: 300px;
+  background: var(--lightest-colour);
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: var(--darkest-colour);
+}
+
+/* Paragraphs */
+p {
+  line-height: 1.6;
+  color: var(--darkest-colour);
+}
+
+/* Links */
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Add a black background color to the top navigation */
+.topnav {
+  background-color: var(--darkest-colour);
+  overflow: hidden;
+}
+
+/* Style the links inside the navigation bar */
+.topnav a {
+  float: left;
+  color: var(--lightest-colour);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* Change the color of links on hover */
+.topnav a:hover {
+  background-color: var(--lightest-colour);
+  color: var(--darkest-colour);
+}
+
+/* Add a color to the active/current link */
+.topnav a.active {
+  background-color: var(--primary-color);
+  color: var(--lightest-colour);
+}
+
+/* Add a black background color to the bottom navigation */
+.botnav {
+  background-color: var(--midtone-colour);
+  overflow: hidden;
+  margin: auto
+}
+
+/* Style the links inside the navigation bar */
+.botnav a, .botnav p {
+  float: left;
+  color: var(--lightest-colour);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* Change the color of links on hover */
+.botnav a:hover {
+  color: rgb(168, 168, 168);
+}
+
+/* Center element class */
+.center-flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
